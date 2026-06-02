@@ -1,0 +1,83 @@
+<div style="font-family: Arial, sans-serif; line-height: 1.4; color: #333333;">
+  
+  <!-- Meno klienta -->
+  <div style="font-size: 18px; font-weight: bold; color: #000099; margin-bottom: 20px; font-family: Arial, sans-serif;">
+    Branislav PETRÍK
+  </div>
+
+  <!-- Hlavný blok s logom a kontaktmi (margin-bottom zmenšený na 0px) -->
+  <table cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; margin-bottom: 0px;">
+    <tr>
+      <!-- Logo stĺpec -->
+      <td valign="middle" style="padding-right: 25px;">
+        <img src="https://finitopaper.com/podpis/LOGO_SK.png" alt="Finito" width="160" style="display: block; border: 0;">
+      </td>
+      
+      <!-- Vertikálna deliaca čiara -->
+      <td valign="middle" style="border-left: 2px solid #000099; height: 130px; padding: 0;"></td>
+      
+      <!-- Kontaktné údaje stĺpec (Arial Regular, 12px) -->
+      <td valign="middle" style="padding-left: 25px; font-family: Arial, sans-serif; font-weight: normal; font-size: 12px; color: #33a1de;">
+        <table cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse;">
+          <!-- Telefón -->
+          <tr>
+            <td valign="middle" style="padding-bottom: 8px; width: 25px;">
+              <img src="https://finitopaper.com/podpis/PHONE.png" alt="Phone" width="16" style="display: block; border: 0;">
+            </td>
+            <td valign="middle" style="padding-bottom: 8px; font-family: Arial, sans-serif; font-weight: normal; font-size: 12px;">
+              <a href="tel:+421903057110" style="text-decoration: none; color: #33a1de; font-family: Arial, sans-serif; font-weight: normal;">+421 903 057 110</a>
+            </td>
+          </tr>
+          <!-- E-mail -->
+          <tr>
+            <td valign="middle" style="padding-bottom: 8px;">
+              <img src="https://finitopaper.com/podpis/MAIL.png" alt="Mail" width="16" style="display: block; border: 0;">
+            </td>
+            <td valign="middle" style="padding-bottom: 8px; font-family: Arial, sans-serif; font-weight: normal; font-size: 12px;">
+              <a href="mailto:zizin@zizin.sk" style="text-decoration: none; color: #33a1de; font-family: Arial, sans-serif;">zizin@zizin.sk</a>
+            </td>
+          </tr>
+          <!-- Web -->
+          <tr>
+            <td valign="middle" style="padding-bottom: 8px;">
+              <img src="https://finitopaper.com/podpis/WEB.png" alt="Web" width="16" style="display: block; border: 0;">
+            </td>
+            <td valign="middle" style="padding-bottom: 8px; font-family: Arial, sans-serif; font-weight: normal; font-size: 12px;">
+              <a href="https://www.utri.to" target="_blank" style="text-decoration: none; color: #33a1de; font-family: Arial, sans-serif;">www.utri.to</a>
+              <span style="color: #33a1de;"> I </span>
+              <a href="https://www.finitopaper.com" target="_blank" style="text-decoration: none; color: #33a1de; font-family: Arial, sans-serif;">www.finitopaper.com</a>
+            </td>
+          </tr>
+          <!-- Adresa riadok 1 -->
+          <tr>
+            <td valign="top" style="padding-bottom: 4px;">
+              <img src="https://finitopaper.com/podpis/PIN.png" alt="Address" width="16" style="display: block; border: 0; margin-top: 2px;">
+            </td>
+            <td valign="middle" style="padding-bottom: 4px; color: #33a1de; font-family: Arial, sans-serif; font-weight: normal; font-size: 12px;">
+              ZIZIN, s.r.o, Kukučinova 3107
+            </td>
+          </tr>
+          <!-- Adresa riadok 2 -->
+          <tr>
+            <td></td>
+            <td valign="middle" style="color: #33a1de; padding-bottom: 8px; font-family: Arial, sans-serif; font-weight: normal; font-size: 12px;">
+              024 01 Kysucké Nové Mesto, SK
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Veľký reklamný banner -->
+  <div style="margin-bottom: 20px;">
+    <img src="https://finitopaper.com/podpis/BANNER.png" alt="Finito Products" width="550" style="display: block; border: 0; max-width: 100%;">
+  </div>
+
+  <!-- Právny text / Disclaimer (Arial Regular, 10px) -->
+  <div style="font-family: Arial, sans-serif; font-weight: normal; font-size: 10px; color: #7da7d9; line-height: 1.5; max-width: 550px;">
+    Spoločnosť zapísaná v oddiel Sro, vložka číslo 17285/L registra Okresného súdu Žilina.<br>
+    IČO: 36440922, DIČ: 2022147787, IČ DPH: SK 2022147787
+  </div>
+
+</div>
